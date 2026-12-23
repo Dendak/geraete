@@ -6,6 +6,7 @@
   In Intune noch umzusetzen; vorher Eltern informieren, damit Dateien gesichert sind.
 - Leihgeräte für einzelne Stunden im Konferenzzimmer (vergessen oder in Reparatur). Laden und aufbewahren: blaue Laptop-Spinde mit Steckdose.
 - Schulkonto besteht, solange das Kind die Schule besucht.
+- Bezahlung klargestellt: läuft zwischen Eltern und Bund, die Schule gibt nur den Brief des Ministeriums weiter. Neue Frage `#bezahlen`, ohne Betrag und IBAN.
 - Damit erledigt aus der Liste unten: 2, 7, der Termin in 3, Leihgerät in 4, 9 ganz, Verwaltung in 8. Offen bleibt in 1, ab wann das Ausschalten wirkt.
 
 ## 2026-12-23 – Tiefenanalyse und Umbau
