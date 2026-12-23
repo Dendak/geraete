@@ -10,6 +10,7 @@
 | Surface Go 2: keine Reparatur ohne Garantie mehr | [a1.net/schul-tablet](https://www.a1.net/schul-tablet) |
 | Lenovo V14: Ablauf, 90 € Pauschale, Daten werden gelöscht | [lenovo.cancom.at/schulnotebooks](https://lenovo.cancom.at/schulnotebooks/) |
 | Akku, keine Garantiefälle, Versicherung, Ortung nur auf schriftlichen Wunsch | OeAD Garantie, Versicherung & Reparaturen; IKT-Schulverordnung § 10 Z 4 |
+| Lenovo V14: Maße, keine Hülle im Lieferumfang; Laden über USB-C mit 45–65 W | OeAD Gerätemodelle; [Lenovo PSREF V14 G4 AMN (PDF)](https://psref.lenovo.com/syspool/Sys/PDF/Lenovo/Lenovo_V14_G4_AMN/Lenovo_V14_G4_AMN_Spec.pdf) |
 | Kein Ersatz des Eigenanteils bei Defekt | AVB Punkt 5.5 |
 | Klickpfad Kinderschutz, ✕ = „Nicht erlaubt“, 48 Stunden | [BMB-Anleitung (PDF)](https://digitaleslernen.oead.at/fileadmin/Dokumente/digitaleslernen.oead.at/BMB_Anleitung_Kinderschutz_Eltern.pdf). Das ✓ zum Wiedereinschalten zeigt nur der Screenshot, nicht der Text. |
 | Anmeldung mit ID Austria oder Benutzername/Kennwort | Startseite [bildung.gv.at](https://www.bildung.gv.at/) |
