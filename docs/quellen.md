@@ -39,7 +39,8 @@ Aus der Geräteverwaltung der Schule (Stand 22./23.12.2026): Modelle je Klassens
 
 Angaben von Denis (23.12.2026): Webfilter aktiv seit Frühjahr 2026, Store-Sperre und Eltern-Konto ohne Termin, Geräte nach der 4. Klasse
 werden nach Vorgabe des Ministeriums aus Intune entfernt, Leihgeräte für einzelne Stunden im Konferenzzimmer, blaue Laptop-Spinde mit Steckdose,
-Schulkonto besteht, solange das Kind die Schule besucht.
+Schulkonto besteht, solange das Kind die Schule besucht. Zugangsdaten zum Eltern-Konto über EduFlow, Einrichten und Ersatzgerät über die
+Digi-Lehrperson, kein Orten oder Sperren, Kontakt `mdm@herzjesugym.at`, Oberstufe nicht täglich.
 
 Bezahlung an den Bund, Kreditkarte/EPS oder Überweisung auf das Konto „BMB Bildung – Digitale Schule“, Brief mit Absender Bildungsministerium:
 [Muster der AVB- und Zahlungsinformation (PDF)](https://digitaleslernen.oead.at/fileadmin/Dokumente/digitaleslernen.oead.at/BMBWF_Muster_AVB_Zahlungsinfo_SJ_2024_25.pdf). Abwicklung durch die BHAG, nicht durch die Schule: FAQ für Erziehungsberechtigte.

@@ -1,5 +1,17 @@
 # Notizen – geraete
 
+## 2026-12-23 – Zweite Runde Antworten, keine gelben Stellen mehr
+- **VOR DER FREIGABE NÖTIG:** Die Seite sagt „Webfilter ausschalten wirkt innerhalb von 48 Stunden“ (Denis). Das stimmt erst, wenn der
+  Defender-Filter „Webfilter für Schulgeräte“ umgestellt ist (Stand heute: nicht umgestellt, Abmeldung ohne Wirkung; siehe
+  `intune-verteilung/profiles/cccs-kinderschutz/README.md`). Danach mit einem Gerät testen, erst dann freigeben.
+- Webfilter-Daten und OneDrive-Einsicht: Frage von der Seite genommen (Denis: nicht beantworten oder nur offizielle Angaben des Ministeriums).
+- Eltern-Konto: Zugangsdaten über EduFlow. Das Ministerium schreibt in seiner Elterninfo, der Zugang werde ausschließlich Eltern persönlich übergeben.
+- Einrichten nach Reparatur, passendes Ersatzgerät: Kinder melden sich bei ihrer Digi-Lehrperson.
+- Orten und Sperren: kann die Schule nicht. Kennwort in den Ferien: ebenfalls per Mail.
+- **Kontakt geändert (Denis, 23.12.2026): überall `mdm@herzjesugym.at` statt `info@`.**
+- Oberstufe: Gerät muss nicht mehr jeden Tag mit. Neue Fragen `#einrichten`, `#orten`.
+- Die Liste „Offen, Inhalt“ weiter unten ist damit erledigt.
+
 ## 2026-12-23 – Antworten von Denis eingebaut
 - Webfilter aktiv seit Frühjahr 2026. Store-Sperre und Eltern-Konto: kein Termin („ohne Datum“).
 - Nach der 4. Klasse, auch 5. bis 7. Klassen: Geräte werden nach Vorgabe des Ministeriums aus Intune entfernt.
@@ -43,5 +55,5 @@
   3. Danach Datei `CNAME` mit der Adresse pushen und in GitHub Pages HTTPS erzwingen.
 - **Offen, Inhalt:** siehe oben (Liste vom Ausbau).
 - **Prüfen in Intune:** Geräte der 5. bis 8. Klassen müssten nach AVB 8.1 schon aus der Verwaltung genommen sein.
-- **Kontakt (Denis):** nur `info@herzjesugym.at`, keine Telefonnummer der Schule, nicht `mdm@`.
+- **Kontakt (Denis):** nur eine E-Mail-Adresse, keine Telefonnummer der Schule. Adresse inzwischen `mdm@`, siehe oben.
 - **Beobachten:** Die OneDrive-Sicherung wurde erst am 21.12.2026 zugewiesen, vor der Freigabe prüfen, ob sie auf den Geräten wirkt.
