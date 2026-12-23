@@ -6,9 +6,11 @@ Gerät, Eigenanteil, Kinderschutz, Eltern-Konto, Garantie, Reparatur, Verlust, O
 **Vorerst versteckt:** `noindex`, nirgends verlinkt, keine Sitemap. Verlinken oder an Eltern schicken erst, wenn Denis es ausdrücklich sagt.
 
 ## Stack und Struktur
-Reines HTML/CSS, kein Build, keine externen Schriften oder Dienste. Einziges JavaScript: Suche in `faq.html`.
+Reines HTML/CSS, kein Build, keine externen Schriften oder Dienste. JavaScript nur klein am Seitenende: Suche in `faq.html`, Kästen per Link und beim Drucken öffnen.
 - `index.html` – ausführliche Informationen; `faq.html` – häufige Fragen nach Themen, mit Suche; `style.css` – für beide.
   Angaben stehen teils auf beiden Seiten: immer beide ändern (`grep`). Kopf, Navigation und Fußzeile sind doppelt.
+- Nebensachen in `index.html` stehen in `<details id="…"><summary><h3>…` (hält die Seite am Handy kurz). Status, Fristen und Warnungen bleiben sichtbar.
+- Neue Suchwörter: Liste `gleich` im Skript von `faq.html`.
 - Offene Punkte: `<p class="offen"><b>Noch zu klären:</b> …`
 - `logo.png`, `favicon.png`, `apple-touch-icon.png` – aus dem Repo `neu-herzjesugym`
 - `docs/quellen.md` – Quelle zu jeder Angabe; `docs/POZNAMKY.md` – Stand und offene Punkte

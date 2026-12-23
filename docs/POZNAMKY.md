@@ -1,5 +1,28 @@
 # Notizen – geraete
 
+## 2026-12-23 – Tiefenanalyse und Umbau
+- **Erledigt:** Seite rechtlich, fachlich, sprachlich und technisch geprüft und umgebaut. Am Handy etwa 30 % kürzer: Details liegen in
+  aufklappbaren Kästen (Links wie `#lenovo` öffnen sie, beim Drucken sind alle offen). Neue Reihenfolge, häufige Anliegen zuerst.
+- **FAQ:** 42 Fragen (neu: langsam, regeln, verboten, verwaltung, weitergeben, neu-in-der-klasse, gericht). Suche versteht
+  „Passwort“, „Huelle“, „geklaut“ und ganze Sätze.
+- **Rechtlich genauer:** Eigentum (Kind), Verwaltung nicht entfernen, Orten nur auf Wunsch, Mahnung/Gericht, Hinweis in der Fußzeile.
+- **Offen, Inhalt (Schule):**
+  1. Webfilter: Ab wann wirkt das Ausschalten? Bis dahin auf Wunsch für einzelne Geräte möglich? Weg für Eltern ohne Portalzugang?
+  2. Store-Sperre: ab wann, für welche Klassen?
+  3. Eltern-Konto: Wann und wo gibt es die Zugangsdaten? Wer installiert bis dahin Programme und Drucker?
+  4. Reparatur: Leihgerät? Wer richtet das Gerät danach ein? Welche Ersatzgeräte empfiehlt die Schule?
+  5. Verlust: Kann die Schule orten und sperren?
+  6. Kennwort in den Ferien vergessen: Wer hilft?
+  7. Austritt: Wie lange besteht das Schulkonto?
+  8. Oberstufe: Verwendet sie das Surface Go 2 noch im Unterricht, und verwaltet die Schule die Geräte der 5. bis 7. Klassen weiter (AVB 8.1: nein)?
+  9. Schule: Wo laden und aufbewahren? Was gilt bei vergessenem Gerät oder Reparatur?
+  10. Datenschutz: Speichert der Webfilter aufgerufene Seiten? Wer kann das und das OneDrive einsehen?
+- **Nicht auf der Seite, noch zu prüfen:** Haben Schülerinnen und Schüler noch ein Administratorkonto (älterer Elternbrief)?
+- **Schulseite herzjesugym.at (eigene Aufgabe):** Die Fußzeile verweist auf Impressum und Datenschutzerklärung dort. Impressum
+  (Medieninhaber, Unternehmensgegenstand) und die veraltete Datenschutzerklärung vor der Freigabe prüfen.
+- **Für Sommer 2028:** Zahlungsfrist 3 Wochen ab Datum des Briefs, Zustimmung auch auf Papier möglich.
+- **Beim Umzug auf die eigene Adresse:** `og:image` in beiden Seiten anpassen.
+
 ## 2026-12-23 – Erste Fassung
 - **Erledigt:** Informationsseite und eigene FAQ-Seite (Wunsch Denis) gebaut, Fakten belegt (`quellen.md`), Links und Handyansicht geprüft. GitHub Pages ohne eigene Adresse (Vorschau).
 - **Design:** modern und eigenständig in den Schulfarben (Wunsch Denis), bewusst keine Kopie von herzjesugym.at.
@@ -9,15 +32,7 @@
   1. easyname: CNAME `geraete` → `dendak.github.io` (ersetzt für diesen Namen den Wildcard-Eintrag)
   2. bei `.at` zusätzlich im Schul-DNS derselbe CNAME, sonst lädt die Seite im Schulnetz nicht. Bei `.com` nicht nötig.
   3. Danach Datei `CNAME` mit der Adresse pushen und in GitHub Pages HTTPS erzwingen.
-- **Offen, Inhalt (Schule):**
-  1. Ab wann gilt die Store-Sperre, für welche Klasse?
-  2. Ab wann wirkt das Ausschalten des Webfilters?
-  3. Wann und wo bekommen Eltern die Zugangsdaten für das Eltern-Konto?
-  4. Leihgerät während der Reparatur? Welche Ersatzgeräte empfiehlt die Schule?
-  5. Verlust: Kann die Schule orten und sperren?
-  6. Schulkonto-Kennwort in den Ferien vergessen: Wer hilft?
-  7. Austritt: Wie lange besteht das Schulkonto?
-  8. Haben die 4. bis 7. Klassen noch das Surface Go 2? Sonst Tablet-Teil entfernen.
+- **Offen, Inhalt:** siehe oben (Liste vom Ausbau).
 - **Prüfen in Intune:** Geräte der 5. bis 8. Klassen müssten nach AVB 8.1 schon aus der Verwaltung genommen sein.
 - **Kontakt (Denis):** nur `info@herzjesugym.at`, keine Telefonnummer der Schule, nicht `mdm@`.
 - **Beobachten:** Die OneDrive-Sicherung wurde erst am 21.12.2026 zugewiesen, vor der Freigabe prüfen, ob sie auf den Geräten wirkt.

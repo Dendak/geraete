@@ -6,7 +6,7 @@
   --schatten:0 1px 2px rgba(30,10,10,.06),0 12px 32px -12px rgba(30,10,10,.18);
   --kopf:rgba(255,255,255,.86);
 }
-@media (prefers-color-scheme:dark){:root{
+@media screen and (prefers-color-scheme:dark){:root{
   --bg:#141415; --alt:#1c1c1e; --karte:#28282b; --flaeche:#222225; --ink:#f4f3f2; --muted:#b3b1b6; --line:#3a3a3e;
   --rot-text:#ff8f98; --rot-zart:#3d1a1e; --offen-bg:#443807; --offen-ink:#ffe794;
   --ok-bg:#173d22; --ok-ink:#b6f0c4; --aus-bg:#4a1c1e; --aus-ink:#ffc9c9;
@@ -20,6 +20,8 @@ body{margin:0;background:var(--bg);color:var(--ink);font:1.0625rem/1.65 "Segoe U
 a{color:var(--rot-text);text-decoration-thickness:1px;text-underline-offset:.2em}
 a:hover{text-decoration-thickness:2px}
 :focus-visible{outline:3px solid var(--rot-text);outline-offset:3px;border-radius:6px}
+.held :focus-visible,footer :focus-visible{outline-color:#fff}
+.schnell a:focus-visible{outline-offset:-6px}
 .skip{position:absolute;left:-999px}
 .skip:focus{left:1rem;top:1rem;background:var(--karte);padding:.6rem 1rem;z-index:20}
 [hidden]{display:none!important}
@@ -63,26 +65,22 @@ section:nth-of-type(even){background:var(--alt);--flaeche:var(--karte)}
 .karte{border-radius:20px;background:var(--flaeche);padding:1.3rem 1.3rem 1.35rem;margin:0 0 1rem}
 .karte h3{margin-top:0}
 .karte>:last-child{margin-bottom:0}
-.tab{width:100%;border-collapse:collapse;margin:0 0 1rem;font-variant-numeric:tabular-nums}
-.tab th,.tab td{text-align:left;padding:.6rem .6rem .6rem 0;border-bottom:1px solid var(--line);vertical-align:top}
-.tab td:last-child,.tab th:last-child{text-align:right;padding-right:0;white-space:nowrap}
-.tab td:last-child{font-weight:650}
-.tab th{font-weight:500;color:var(--muted);font-size:.92rem}
 
 .offen{background:var(--offen-bg);color:var(--offen-ink);border-radius:14px;padding:.75rem 1rem;margin:0 0 1rem;font-size:1rem;line-height:1.5}
 .wichtig{background:var(--rot-zart);border-radius:16px;padding:1rem 1.15rem;margin:0 0 1.1rem}
 .wichtig>:last-child{margin-bottom:0}
 
 .status{display:grid;gap:.6rem;margin:0 0 1.1rem;padding:0;list-style:none}
-.status li{display:grid;grid-template-columns:8.2rem 1fr;gap:.9rem;align-items:center;margin:0}
-.pille{border-radius:99px;padding:.4rem .6rem;text-align:center;font-weight:700;font-size:.95rem}
+.status li{display:flex;flex-wrap:wrap;gap:.3rem .9rem;align-items:center;margin:0}
+.status li>:last-child{flex:1 1 8rem}
+.pille{flex:0 0 8.2rem;border-radius:99px;padding:.4rem .6rem;text-align:center;font-weight:700;font-size:.95rem}
 .an{background:var(--ok-bg);color:var(--ok-ink)} .aus{background:var(--aus-bg);color:var(--aus-ink)}
 
 .suche{margin:2.2rem 0 1.2rem;max-width:42rem}
 .suche label{display:block;font-weight:650;margin-bottom:.45rem}
 .suche input{width:100%;font:inherit;font-size:1.1rem;padding:.9rem 1.15rem;border:2px solid var(--muted);border-radius:16px;background:var(--karte);color:var(--ink)}
-.suche input:focus{outline:none;border-color:var(--rot-text)}
-#treffer:empty{display:none}
+.suche input::placeholder{color:var(--muted);opacity:1}
+#treffer:empty{margin:0}
 .themen{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin:0}
 .themen li{margin:0}
 .themen a{display:block;padding:.5rem .95rem;border-radius:99px;background:var(--flaeche);color:var(--ink);text-decoration:none;font-weight:600;font-size:.97rem}
@@ -97,6 +95,16 @@ summary::-webkit-details-marker{display:none}
 summary::after{content:"";position:absolute;right:.3rem;top:1.35rem;width:.6rem;height:.6rem;border:solid var(--rot-text);border-width:0 2.5px 2.5px 0;transform:rotate(45deg);transition:transform .18s}
 details[open] summary::after{transform:translateY(.3rem) rotate(225deg)}
 
+summary h3{display:inline;font-size:1.12rem;margin:0}
+details>:nth-child(2){margin-top:.1rem}
+.karte+.karte{margin-top:0}
+section details{margin-bottom:.7rem}
+section :not(details)+details{margin-top:1.3rem}
+details+:not(details){margin-top:1.3rem}
+.sprachen{margin:0 0 1.2rem}
+.knopf{display:inline-block;background:var(--rot);color:#fff;font-weight:650;text-decoration:none;border-radius:99px;padding:.7rem 1.3rem}
+.knopf:hover{text-decoration:underline}
+
 footer{background:#1a1a1c;color:#c9c7cb;padding:2.6rem 0 3rem;font-size:.97rem}
 footer a{color:#fff}
 footer p:last-child{margin:0}
@@ -105,10 +113,30 @@ footer p:last-child{margin:0}
   .schnell{grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
   .schnell a{min-height:9.5rem;padding:1.35rem;font-size:1.15rem}
 }
+/* Sehr schmal oder stark vergrößert: Kacheln untereinander, Kopf läuft nicht mit */
+@media (max-width:20em){
+  .schnell{grid-template-columns:minmax(0,1fr)}
+  .schnell a{flex-direction:row;align-items:center;justify-content:flex-start;min-height:0;overflow-wrap:anywhere}
+  .schnell svg{flex:none}
+  .kopf nav a{padding:.55rem .5rem}
+}
+@media (max-width:19em){.kopf .breit{flex-wrap:wrap}}
+@media (max-width:20em),(max-height:25em){.kopf{position:static}html{scroll-padding-top:1rem}}
 /* Am PC: Überschrift links (läuft mit), Text rechts */
 @media (min-width:60rem){
   section>.w,.thema{display:grid;grid-template-columns:18rem minmax(0,1fr);column-gap:3.5rem}
   section>.w>*,.thema>*{grid-column:2}
   section>.w>h2,.thema>h2{grid-column:1;grid-row:1/span 60;align-self:start;position:sticky;top:6rem}
 }
-@media print{.kopf,.schnell,.skip,.suche,.themen{display:none}.held{background:none;color:#000;padding:0}section{padding:1rem 0}}
+@media print{
+  .kopf,.schnell,.skip,.suche,.themen,#treffer,summary::after{display:none}
+  .held,.faq .held{background:none;color:#000;padding:0}
+  .held a{color:var(--rot-text)}
+  section,.thema,.thema:last-child{padding:1rem 0}
+  .schritte>li::before{background:none;color:#000;border:1.5px solid #000}
+  .pille,.offen,.wichtig,.entwurf{border:1px solid #777}
+  h2,h3{break-after:avoid}
+  li,details,.offen,.wichtig,.karte{break-inside:avoid}
+  footer{background:none;color:#000;padding:1rem 0}
+  footer a{color:#000}
+}

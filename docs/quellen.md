@@ -19,6 +19,20 @@
 | Schulwechsel, Gerätebörse, Office danach weg | OeAD [Schulwechsel & Gerätebörse](https://digitaleslernen.oead.at/de/fuer-eltern/schulwechsel-geraeteboerse), FAQ |
 | Nach der 4. Klasse endet die Geräteverwaltung, Gerät mit eigenem Konto weiter nutzbar | AVB Punkt 8.1; OeAD [Gerätemanagement (MDM)](https://digitaleslernen.oead.at/de/fuer-schulen/geraetemanagement-mdm), Abschnitt „Wenn Schülerinnen und Schüler die Schule verlassen“ |
 | Hotline-Zeiten | OeAD [Support](https://digitaleslernen.oead.at/de/kontakte/oead-digitales-lernen-support) |
+| Eigentümer ist das Kind, nicht die Eltern; Eltern sind Vertragspartner und gesetzliche Vertreter | SchulDigiG § 4 Abs. 1, § 5 Abs. 1; AVB 1.4, 4.2, 7.2; Erläuterungen RV 480 zu § 5; ABGB §§ 158, 183. Einzelne OeAD-Seiten nennen die Eltern Eigentümer, das ist ungenau. |
+| Eigentum erst nach Bezahlung oder Befreiung, vorher Leihe | AVB 2.5, 7.2, 9 |
+| Verwaltung nicht entfernen, sonst Auflösung, Rückgabe, Eigenanteil weg | AVB 11.1.4, 11.1.6, 12.1 bis 12.3 |
+| Risiko für selbst installierte Programme; Programme nur für Schulzwecke | AVB 11.1.5; Zweckbindung: AVB 7.3 |
+| Weitergabe nur mit Zustimmung des Bundes | AVB 8.3 (Geschwister: eigene Auslegung) |
+| Neu in der 2. bis 4. Klasse: Gerät möglich | SchulDigiG § 4 Abs. 1 Z 2; FAQ des OeAD |
+| Nicht erlaubte Verwendung, Aufnahmen nur mit Zustimmung | IKT-Schulverordnung §§ 12, 13 Abs. 3 |
+| Zugriff der Lehrpersonen, Kontrolle nur in Ausnahmen, Orten/Sperren/Löschen nur auf Wunsch | SchulDigiG § 6 mit BDG § 79e (Kontrolle, Zugriff nicht unbemerkt); IKT-Schulverordnung § 10 (BGBl. II 14/2026); BilDokG 2020 § 4 (Auskunft: Schulleitung) |
+| Schule wird informiert, wenn Eltern den Schutz ausschalten | BMB-Elterninfo Windows (PDF) |
+| Reparatur laut OeAD in 7 Werktagen | OeAD, FAQ für Schulen, Schadensfall |
+| A1: „Garantiefall melden“, Unterlagen, Versandschachtel | [a1.net/schul-tablet](https://www.a1.net/schul-tablet) |
+| Gerätebörse: Gerät muss funktionieren und zurückgesetzt sein; neue Schule muss es annehmen, nicht selbst einschalten | OeAD Schulwechsel & Gerätebörse (Eltern und Schulen) |
+| Zahlungsbefehl: Einspruch 4 Wochen ab Zustellung; Finanzprokuratur | ZPO § 248 Abs. 2; FAQ des OeAD, Mahnungen |
+| ORF-Beitrag, Fernsprechentgelt, EAG-Kosten-Deckelung | [obs.at/befreiung](https://www.obs.at/befreiung) |
 
 Aus der Geräteverwaltung der Schule (Stand 22./23.12.2026): Modelle je Klassenstufe, Stand von Webfilter, Store-Sperre und Eltern-Konto,
-60-Tage-Frist, Updates, OneDrive-Sicherung. Die Zuordnung Klasse → Ausgabejahr ist aus der Schulstufe abgeleitet.
+60-Tage-Frist, Updates, OneDrive-Sicherung, Sperre sozialer Netzwerke. Die Zuordnung Klasse → Ausgabejahr ist aus der Schulstufe abgeleitet.
