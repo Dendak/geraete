@@ -3,6 +3,7 @@
 | Angabe auf der Seite | Quelle |
 |---|---|
 | 25 % Eigenanteil, Eigentum des Kindes, Zweckbindung, 3 Wochen Zahlungsziel | OeAD [AVB, Bezahlung & Befreiung](https://digitaleslernen.oead.at/de/fuer-eltern/avb-bezahlung-befreiung); [AVB (PDF, 1.4.2025)](https://digitaleslernen.oead.at/fileadmin/Dokumente/digitaleslernen.oead.at/Allgemeine_Vertragsbedingungen.pdf) Punkte 5, 7, 9; SchulDigiG § 5 |
+| Gerät täglich mitbringen, aufgeladen und einsatzbereit, Verwendung nach Vorgabe der Lehrperson | Vorgabe der Schule (Denis, 23.12.2026); SchUG § 43 Abs. 1 (Schüler), § 61 Abs. 1 (Eltern); AVB 11.1.1 bis 11.1.3; OeAD-Broschüre für Erziehungsberechtigte |
 | Befreiungsgründe, Frist Salzburg 9. Juli 2027, BHAG-Adressen, Mahnungen | dieselbe OeAD-Seite; [FAQ für Erziehungsberechtigte](https://digitaleslernen.oead.at/de/faqs/faqs-fuer-erziehungsberechtigte) |
 | Ablauf der Ausgabe, Übernahmebestätigung | OeAD [So bekommt Ihr Kind ein Gerät](https://digitaleslernen.oead.at/de/fuer-eltern/so-bekommt-ihr-kind-ein-geraet) |
 | Preise und Garantiedauer je Modell und Schuljahr | OeAD [Gerätemodelle](https://digitaleslernen.oead.at/de/fuer-schulen/die-geraete/geraetemodelle) (Windows Notebook, Windows Tablet) |
