@@ -9,6 +9,9 @@
   Defender-Filter „Webfilter für Schulgeräte“ umgestellt ist (Stand heute: nicht umgestellt, Abmeldung ohne Wirkung; siehe
   `intune-verteilung/profiles/cccs-kinderschutz/README.md`). Danach mit einem Gerät testen, erst dann freigeben.
 - Webfilter-Daten und OneDrive-Einsicht: Frage von der Seite genommen (Denis: nicht beantworten oder nur offizielle Angaben des Ministeriums).
+  Gesucht und nichts Passendes gefunden (BMB, OeAD, Wiki des Ministeriums, RIS): Es gibt keine offizielle Aussage, ob Seiten gespeichert werden und wer sie
+  sieht. Am nächsten kommt die [Anfragebeantwortung 4588/AB](https://www.parlament.gv.at/dokument/XXVIII/AB/4588/imfname_1755514.pdf) vom 4.5.2026
+  (Speicherung „entsprechend der Angaben der jeweiligen Hersteller“). Bleibt daher weg.
 - Eltern-Konto: Zugangsdaten über EduFlow. Das Ministerium schreibt in seiner Elterninfo, der Zugang werde ausschließlich Eltern persönlich übergeben.
 - Einrichten nach Reparatur, passendes Ersatzgerät: Kinder melden sich bei ihrer Digi-Lehrperson.
 - Orten und Sperren: kann die Schule nicht. Kennwort in den Ferien: ebenfalls per Mail.
