@@ -1,0 +1,21 @@
+# Quellen (gelesen am 23.12.2026)
+
+| Angabe auf der Seite | Quelle |
+|---|---|
+| 25 % Eigenanteil, Eigentum des Kindes, Zweckbindung, 3 Wochen Zahlungsziel | OeAD [AVB, Bezahlung & Befreiung](https://digitaleslernen.oead.at/de/fuer-eltern/avb-bezahlung-befreiung); [AVB (PDF, 1.4.2025)](https://digitaleslernen.oead.at/fileadmin/Dokumente/digitaleslernen.oead.at/Allgemeine_Vertragsbedingungen.pdf) Punkte 5, 7, 9; SchulDigiG § 5 |
+| Befreiungsgründe, Frist Salzburg 9. Juli 2027, BHAG-Adressen, Mahnungen | dieselbe OeAD-Seite; [FAQ für Erziehungsberechtigte](https://digitaleslernen.oead.at/de/faqs/faqs-fuer-erziehungsberechtigte) |
+| Ablauf der Ausgabe, Übernahmebestätigung | OeAD [So bekommt Ihr Kind ein Gerät](https://digitaleslernen.oead.at/de/fuer-eltern/so-bekommt-ihr-kind-ein-geraet) |
+| Preise und Garantiedauer je Modell und Schuljahr | OeAD [Gerätemodelle](https://digitaleslernen.oead.at/de/fuer-schulen/die-geraete/geraetemodelle) (Windows Notebook, Windows Tablet) |
+| Surface Go 2: Garantie „bis Oktober 2026“ (2023/24), Ende im Herbst 2025 (2021/22) | dieselbe Seite; OeAD [Garantie, Versicherung & Reparaturen](https://digitaleslernen.oead.at/de/fuer-eltern/garantie-versicherung-reparaturen). Für 2022/23 nennt der OeAD beim Windows-Tablet keine Garantiedauer. |
+| Surface Go 2: keine Reparatur ohne Garantie mehr | [a1.net/schul-tablet](https://www.a1.net/schul-tablet) |
+| Lenovo V14: Ablauf, 90 € Pauschale, Daten werden gelöscht | [lenovo.cancom.at/schulnotebooks](https://lenovo.cancom.at/schulnotebooks/) |
+| Akku, keine Garantiefälle, Versicherung, Ortung nur auf schriftlichen Wunsch | OeAD Garantie, Versicherung & Reparaturen; IKT-Schulverordnung § 10 Z 4 |
+| Kein Ersatz des Eigenanteils bei Defekt | AVB Punkt 5.5 |
+| Klickpfad Kinderschutz, ✕ = „Nicht erlaubt“, 48 Stunden | [BMB-Anleitung (PDF)](https://digitaleslernen.oead.at/fileadmin/Dokumente/digitaleslernen.oead.at/BMB_Anleitung_Kinderschutz_Eltern.pdf). Das ✓ zum Wiedereinschalten zeigt nur der Screenshot, nicht der Text. |
+| Anmeldung mit ID Austria oder Benutzername/Kennwort | Startseite [bildung.gv.at](https://www.bildung.gv.at/) |
+| Eltern-Konto: persönliche Übergabe, Kennwort sofort ändern | [BMB-Elterninfo Windows (PDF)](https://digitaleslernen.oead.at/fileadmin/Dokumente/digitaleslernen.oead.at/BMB_Elterinfo_Kinderschutz_Windows_FIN.pdf) |
+| Schulwechsel, Gerätebörse, Office danach weg | OeAD [Schulwechsel & Gerätebörse](https://digitaleslernen.oead.at/de/fuer-eltern/schulwechsel-geraeteboerse), FAQ |
+| Hotline-Zeiten | OeAD [Support](https://digitaleslernen.oead.at/de/kontakte/oead-digitales-lernen-support) |
+
+Aus der Geräteverwaltung der Schule (Stand 22./23.12.2026): Modelle je Klassenstufe, Stand von Webfilter, Store-Sperre und Eltern-Konto,
+60-Tage-Frist, Updates, OneDrive-Sicherung. Die Zuordnung Klasse → Ausgabejahr ist aus der Schulstufe abgeleitet.
