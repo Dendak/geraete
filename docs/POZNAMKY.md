@@ -19,5 +19,5 @@
   7. Austritt: Wie lange besteht das Schulkonto?
   8. Haben die 4. bis 7. Klassen noch das Surface Go 2? Sonst Tablet-Teil entfernen.
 - **Prüfen in Intune:** Geräte der 5. bis 8. Klassen müssten nach AVB 8.1 schon aus der Verwaltung genommen sein.
-- **Kontakt (Denis):** `mdm@herzjesugym.at` für alle Gerätefragen. Vor der Freigabe mit einer Testmail prüfen, ob das Postfach empfängt.
+- **Kontakt (Denis):** nur `info@herzjesugym.at`, keine Telefonnummer der Schule, nicht `mdm@`.
 - **Beobachten:** Die OneDrive-Sicherung wurde erst am 21.12.2026 zugewiesen, vor der Freigabe prüfen, ob sie auf den Geräten wirkt.
