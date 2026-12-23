@@ -36,7 +36,7 @@
 - **Design:** modern und eigenständig in den Schulfarben (Wunsch Denis), bewusst keine Kopie von herzjesugym.at.
 - **Kosten herausgenommen (Denis):** bis Sommer 2028 kein Thema. Entfernt sind Preise, „Was kostet das Gerät?“ und der Ablauf „Neues Gerät“. Im Sommer 2028 wieder einbauen, der alte Text steht in Commit `314087e`. Die Befreiung bleibt, die Frist der 1. Klassen läuft bis 9. Juli 2027.
 - **Stift/Tastatur entfernt, Hülle und zweites Ladegerät ergänzt (Denis).**
-- **Offen, Adresse:** Denis entscheidet. Vorschlag `geraete.herzjesugym.at`, wie `ametur` und `zeiterfassung`.
+- **Adresse entschieden (Denis, 23.12.2026):** `geraete.herzjesugym.at`, wie `ametur` und `zeiterfassung`. Noch einzurichten, in dieser Reihenfolge:
   1. easyname: CNAME `geraete` → `dendak.github.io` (ersetzt für diesen Namen den Wildcard-Eintrag)
   2. bei `.at` zusätzlich im Schul-DNS derselbe CNAME, sonst lädt die Seite im Schulnetz nicht. Bei `.com` nicht nötig.
   3. Danach Datei `CNAME` mit der Adresse pushen und in GitHub Pages HTTPS erzwingen.
