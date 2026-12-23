@@ -5,9 +5,9 @@
   Keine Kärtchen, Schatten, runden Ecken, Pillen oder Symbole mehr. In den sechs Feldern steht statt eines Symbols eine kurze Info.
 
 ## 2026-12-23 – Zweite Runde Antworten, keine gelben Stellen mehr
-- **VOR DER FREIGABE NÖTIG:** Die Seite sagt „Webfilter ausschalten wirkt innerhalb von 48 Stunden“ (Denis). Das stimmt erst, wenn der
-  Defender-Filter „Webfilter für Schulgeräte“ umgestellt ist (Stand heute: nicht umgestellt, Abmeldung ohne Wirkung; siehe
-  `intune-verteilung/profiles/cccs-kinderschutz/README.md`). Danach mit einem Gerät testen, erst dann freigeben.
+- **VOR DER FREIGABE NÖTIG:** Webfilter-Abmeldung mit einem echten Gerät testen. Der Defender-Filter ist seit 23.12.2026, ca. 11:27, umgestellt und
+  soll abgemeldete Geräte automatisch ausnehmen, getestet ist das noch nicht (`intune-verteilung/profiles/cccs-kinderschutz/README.md`).
+  Auf der Seite steht deshalb „laut Ministerium bis zu 48 Stunden“, keine feste Zusage.
 - Webfilter-Daten und OneDrive-Einsicht: Frage von der Seite genommen (Denis: nicht beantworten oder nur offizielle Angaben des Ministeriums).
   Gesucht und nichts Passendes gefunden (BMB, OeAD, Wiki des Ministeriums, RIS): Es gibt keine offizielle Aussage, ob Seiten gespeichert werden und wer sie
   sieht. Am nächsten kommt die [Anfragebeantwortung 4588/AB](https://www.parlament.gv.at/dokument/XXVIII/AB/4588/imfname_1755514.pdf) vom 4.5.2026
