@@ -2,6 +2,7 @@
 
 ## 2026-12-23 – Erste Fassung
 - **Erledigt:** Informationsseite und eigene FAQ-Seite (Wunsch Denis) gebaut, Fakten belegt (`quellen.md`), Links und Handyansicht geprüft. GitHub Pages ohne eigene Adresse (Vorschau).
+- **Design:** modern und eigenständig in den Schulfarben (Wunsch Denis), bewusst keine Kopie von herzjesugym.at.
 - **Offen, Adresse:** Denis entscheidet. Vorschlag `geraete.herzjesugym.at`, wie `ametur` und `zeiterfassung`.
   1. easyname: CNAME `geraete` → `dendak.github.io` (ersetzt für diesen Namen den Wildcard-Eintrag)
   2. bei `.at` zusätzlich im Schul-DNS derselbe CNAME, sonst lädt die Seite im Schulnetz nicht. Bei `.com` nicht nötig.

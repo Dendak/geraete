@@ -16,20 +16,18 @@
 </head>
 <body>
 <a class="skip" href="#inhalt">Zum Inhalt springen</a>
-<header><div class="w">
-  <img src="logo.png" alt="" width="46" height="46">
-  <p><b>Privatgymnasium der Herz-Jesu-Missionare</b>Informationen für Eltern</p>
+<header class="kopf"><div class="breit">
+  <a class="marke" href="./"><img src="logo.png" alt="" width="40" height="40"><span>Herz-Jesu-Gymnasium</span></a>
+  <nav aria-label="Seiten"><a href="./">Infos</a><a href="faq.html" aria-current="page">Fragen</a></nav>
 </div></header>
-<nav class="seiten" aria-label="Seiten"><div class="w">
-  <a href="./">Informationen</a>
-  <a href="faq.html" aria-current="page">Häufige Fragen</a>
-</div></nav>
 
-<div class="entwurf"><div class="w"><p><b>Entwurf:</b> Diese Seite ist noch in Arbeit. Was gelb markiert ist, klärt die Schule noch.</p></div></div>
-
-<main id="inhalt" class="faq"><div class="w">
+<main id="inhalt" class="faq">
+<div class="held"><div class="breit">
   <h1>Häufige Fragen von Eltern</h1>
   <p class="lead">Kurze Antworten zum Laptop oder Tablet aus der Geräteinitiative. Ausführlich steht alles auf der Seite <a href="./">Informationen</a>.</p>
+  <p class="entwurf"><b>Entwurf.</b> Was gelb markiert ist, klärt die Schule noch.</p>
+</div></div>
+<div class="w">
   <form class="suche" role="search" hidden><label for="q">Fragen durchsuchen</label><input id="q" type="search" placeholder="z. B. Garantie, Kennwort, Webfilter" autocomplete="off"></form>
   <p id="treffer" role="status"></p>
   <ul class="themen" aria-label="Themen">
@@ -126,8 +124,10 @@
   <details id="vierte"><summary>Was ändert sich nach der 4. Klasse?</summary>
     <p class="offen"><b>Noch zu klären:</b> Das klärt die Schule noch. Das Gerät gehört in jedem Fall weiter Ihrem Kind.</p></details>
   </div>
+  <div class="thema">
   <h2>Ihre Frage ist nicht dabei?</h2>
   <p>Rufen Sie uns an oder schreiben Sie uns: <a href="tel:+43662432901">+43 662 432901</a>, <a href="mailto:info@herzjesugym.at">info@herzjesugym.at</a>. Weitere Stellen finden Sie unter <a href="./#kontakt">Kontakt</a>.</p>
+</div>
 </div></main>
 
 <footer><div class="w">
@@ -147,11 +147,11 @@
   q.addEventListener('input',function(){
     var w=norm(q.value).split(/\s+/).filter(Boolean),n=0;
     alle.forEach(function(d){var ok=w.every(function(x){return d.text.indexOf(x)>-1});d.hidden=!ok;if(ok)n++});
-    document.querySelectorAll('.thema').forEach(function(t){t.hidden=!t.querySelector('details:not([hidden])')});
+    document.querySelectorAll('.thema').forEach(function(t){if(t.querySelector('details'))t.hidden=!t.querySelector('details:not([hidden])')});
     themen.hidden=w.length>0;
     info.textContent=!w.length?'':n===0?'Keine Frage gefunden. Versuchen Sie ein anderes Wort.':n===1?'1 Frage gefunden':n+' Fragen gefunden';
   });
-  function auf(){var d=document.getElementById(location.hash.slice(1));if(d&&d.tagName==='DETAILS'){d.open=true;d.scrollIntoView()}}
+  function auf(){var d=document.getElementById(location.hash.slice(1));if(d&&d.tagName==='DETAILS'){d.open=true;d.scrollIntoView({behavior:'instant'})}}
   addEventListener('hashchange',auf);auf();
 })();
 </script>
