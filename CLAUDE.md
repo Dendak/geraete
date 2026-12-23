@@ -30,3 +30,7 @@ Adresse und DNS: siehe `docs/POZNAMKY.md`. Die Datei `CNAME` erst anlegen, wenn 
 
 ## Freigeben (nur auf Denis' Wunsch)
 `<meta name="robots" …>` und den gelben Entwurf-Balken auf beiden Seiten entfernen, dann auf der Schulseite verlinken.
+
+## Gestaltung
+Vorbild ist das MSC-Logo: Rot, Weiß, dicke schwarze Linien, die Felder teilen, große fette Überschriften. Bewusst nicht generisch (Wunsch Denis):
+keine Kärtchen mit Schatten, keine runden Ecken, keine Pillen, keine Symbole in farbigen Kästchen, keine Verläufe.

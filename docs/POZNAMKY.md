@@ -1,5 +1,9 @@
 # Notizen – geraete
 
+## 2026-12-23 – Gestaltung nach dem Schullogo
+- Denis: Die Kacheln wirkten zu generisch („nach KI“). Jetzt Rot, Weiß und dicke schwarze Linien wie das Kreuz im MSC-Logo, auf beiden Seiten.
+  Keine Kärtchen, Schatten, runden Ecken, Pillen oder Symbole mehr. In den sechs Feldern steht statt eines Symbols eine kurze Info.
+
 ## 2026-12-23 – Zweite Runde Antworten, keine gelben Stellen mehr
 - **VOR DER FREIGABE NÖTIG:** Die Seite sagt „Webfilter ausschalten wirkt innerhalb von 48 Stunden“ (Denis). Das stimmt erst, wenn der
   Defender-Filter „Webfilter für Schulgeräte“ umgestellt ist (Stand heute: nicht umgestellt, Abmeldung ohne Wirkung; siehe
