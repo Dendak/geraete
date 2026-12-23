@@ -16,8 +16,8 @@
   4. Leihgerät während der Reparatur? Welche Ersatzgeräte empfiehlt die Schule?
   5. Verlust: Kann die Schule orten und sperren?
   6. Schulkonto-Kennwort in den Ferien vergessen: Wer hilft?
-  7. Austritt: Wie lange besteht das Schulkonto? Was ändert sich nach der 4. Klasse?
-     (AVB Punkt 8.1: Die Geräteverwaltung endet mit dem Abschluss der Sekundarstufe I.)
+  7. Austritt: Wie lange besteht das Schulkonto?
   8. Haben die 4. bis 7. Klassen noch das Surface Go 2? Sonst Tablet-Teil entfernen.
+- **Prüfen in Intune:** Geräte der 5. bis 8. Klassen müssten nach AVB 8.1 schon aus der Verwaltung genommen sein.
 - **Kontakt (Denis):** `mdm@herzjesugym.at` für alle Gerätefragen. Vor der Freigabe mit einer Testmail prüfen, ob das Postfach empfängt.
 - **Beobachten:** Die OneDrive-Sicherung wurde erst am 21.12.2026 zugewiesen, vor der Freigabe prüfen, ob sie auf den Geräten wirkt.

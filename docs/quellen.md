@@ -16,6 +16,7 @@
 | Anmeldung mit ID Austria oder Benutzername/Kennwort | Startseite [bildung.gv.at](https://www.bildung.gv.at/) |
 | Eltern-Konto: persönliche Übergabe, Kennwort sofort ändern | [BMB-Elterninfo Windows (PDF)](https://digitaleslernen.oead.at/fileadmin/Dokumente/digitaleslernen.oead.at/BMB_Elterinfo_Kinderschutz_Windows_FIN.pdf) |
 | Schulwechsel, Gerätebörse, Office danach weg | OeAD [Schulwechsel & Gerätebörse](https://digitaleslernen.oead.at/de/fuer-eltern/schulwechsel-geraeteboerse), FAQ |
+| Nach der 4. Klasse endet die Geräteverwaltung, Gerät mit eigenem Konto weiter nutzbar | AVB Punkt 8.1; OeAD [Gerätemanagement (MDM)](https://digitaleslernen.oead.at/de/fuer-schulen/geraetemanagement-mdm), Abschnitt „Wenn Schülerinnen und Schüler die Schule verlassen“ |
 | Hotline-Zeiten | OeAD [Support](https://digitaleslernen.oead.at/de/kontakte/oead-digitales-lernen-support) |
 
 Aus der Geräteverwaltung der Schule (Stand 22./23.12.2026): Modelle je Klassenstufe, Stand von Webfilter, Store-Sperre und Eltern-Konto,
