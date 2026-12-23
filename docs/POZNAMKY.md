@@ -1,5 +1,13 @@
 # Notizen – geraete
 
+## 2026-12-23 – Antworten von Denis eingebaut
+- Webfilter aktiv seit Frühjahr 2026. Store-Sperre und Eltern-Konto: kein Termin („ohne Datum“).
+- Nach der 4. Klasse, auch 5. bis 7. Klassen: Geräte werden nach Vorgabe des Ministeriums aus Intune entfernt.
+  In Intune noch umzusetzen; vorher Eltern informieren, damit Dateien gesichert sind.
+- Leihgeräte für einzelne Stunden im Konferenzzimmer (vergessen oder in Reparatur). Laden und aufbewahren: blaue Laptop-Spinde mit Steckdose.
+- Schulkonto besteht, solange das Kind die Schule besucht.
+- Damit erledigt aus der Liste unten: 2, 7, der Termin in 3, Leihgerät in 4, 9 ganz, Verwaltung in 8. Offen bleibt in 1, ab wann das Ausschalten wirkt.
+
 ## 2026-12-23 – Tiefenanalyse und Umbau
 - **Erledigt:** Seite rechtlich, fachlich, sprachlich und technisch geprüft und umgebaut. Am Handy etwa 30 % kürzer: Details liegen in
   aufklappbaren Kästen (Links wie `#lenovo` öffnen sie, beim Drucken sind alle offen). Neue Reihenfolge, häufige Anliegen zuerst.

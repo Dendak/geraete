@@ -36,3 +36,7 @@
 
 Aus der Geräteverwaltung der Schule (Stand 22./23.12.2026): Modelle je Klassenstufe, Stand von Webfilter, Store-Sperre und Eltern-Konto,
 60-Tage-Frist, Updates, OneDrive-Sicherung, Sperre sozialer Netzwerke. Die Zuordnung Klasse → Ausgabejahr ist aus der Schulstufe abgeleitet.
+
+Angaben von Denis (23.12.2026): Webfilter aktiv seit Frühjahr 2026, Store-Sperre und Eltern-Konto ohne Termin, Geräte nach der 4. Klasse
+werden nach Vorgabe des Ministeriums aus Intune entfernt, Leihgeräte für einzelne Stunden im Konferenzzimmer, blaue Laptop-Spinde mit Steckdose,
+Schulkonto besteht, solange das Kind die Schule besucht.
